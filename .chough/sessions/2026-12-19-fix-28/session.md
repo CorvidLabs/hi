@@ -19,13 +19,9 @@ files: []
 observations: []
 bugs: []
 blockers: []
-waiting_on_human:
-  - gate: "Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)"
-    holds: plan
-    drives: approve
-    opened: 2026-12-19T20:55:13Z
+waiting_on_human: []
 run_consents: []
-next: Waiting for scope approval of fix-28
+next: "Gate \"Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)\" closed (approved); run `chough stage advance` to move on."
 ---
 # Fix 28: hi check names file+section for empty Intent; agent boundary documented
 
@@ -36,6 +32,8 @@ Fix 28: hi check names file+section for empty Intent; agent boundary documented
 ## Where it stands
 
 ## Decisions and why
+
+- 0xLeif decided "Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)": "I approve and yes let's try those" (pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 12:29 America/Denver — Leif approved wave-2 batch 1 including the hi #28 rider (REQ-check-017 template-comment Intent naming + AGENTS.md agent-boundary docs; --drafted-by CLI out of scope); this is batch item 4's scope gate); recorded by GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi); a relayed claim, not authenticated; ran specsync change approve fix-28 as 0xLeif
 
 ## What was verified
 
@@ -58,3 +56,16 @@ Fix 28: hi check names file+section for empty Intent; agent boundary documented
   - holds: plan
   - drives: approve
   - by: unknown agent (hc t27g)
+- 2026-12-19T20:57:52Z · gate-closed · plan → plan · Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part) ^t-a994fb
+  - native_change: fix-28
+  - revision: 7de9db58649252f1d2ec370de0e8c9e12a22307c
+  - relayed_by:
+    - decided_by: 0xLeif
+    - words: I approve and yes let's try those
+    - where: pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 12:29 America/Denver — Leif approved wave-2 batch 1 including the hi #28 rider (REQ-check-017 template-comment Intent naming + AGENTS.md agent-boundary docs; --drafted-by CLI out of scope); this is batch item 4's scope gate
+    - recorded_by: GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi)
+    - summary_digest: 4d4b9c9d493495a43d11b98cbb3c51dc512ae622db0d983daff0e4b823692eca
+    - list: 74d8ef5ad366
+    - native: specsync change approve fix-28
+    - actor: 0xLeif
+  - by: unknown agent (hc t1x6)

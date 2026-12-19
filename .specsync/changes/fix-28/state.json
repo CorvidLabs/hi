@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "workflow_version": 2,
+  "workflow_version": 3,
   "workflow_origin_version": 2,
   "id": "fix-28",
   "slug": "fix-28",
   "title": "Fix 28",
   "description": "fix 28",
   "kind": "feature",
-  "state": "draft",
+  "state": "approved",
   "base_commit": "2d174b05a10d5e73250815acaa7d2af8340fa0e8",
   "created_at": 1797713553,
-  "updated_at": 1797713571,
+  "updated_at": 1797713872,
   "affected_specs": [
     "check"
   ],

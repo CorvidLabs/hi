@@ -1,4 +1,51 @@
 {
-  "approvals": [],
+  "approvals": [
+    {
+      "gate": "definition",
+      "actor": "0xLeif",
+      "timestamp": 1797713872,
+      "digest": "6803d376a0338b3679871e1392e47545992450f4fce230a89c7698358163258e",
+      "note": "Approved by 0xLeif at the Chough gate \"Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)\": \"I approve and yes let's try those\" (pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 12:29 America/Denver — Leif approved wave-2 batch 1 including the hi #28 rider (REQ-check-017 template-comment Intent naming + AGENTS.md agent-boundary docs; --drafted-by CLI out of scope); this is batch item 4's scope gate). Relayed and recorded by GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi) at 2026-12-19T20:57:52Z through chough gate record 74d8ef5ad366; a relayed claim, not authenticated.",
+      "approved_scope": {
+        "schema_version": 1,
+        "change_id": "fix-28",
+        "title": "Fix 28",
+        "description": "fix 28",
+        "kind": "feature",
+        "affected_specs": [
+          "check"
+        ],
+        "affected_paths": [
+          ".chough/cases/",
+          "AGENTS.md",
+          "specs/check/requirements.md",
+          "src/",
+          "tests/"
+        ],
+        "no_spec_change": false,
+        "no_spec_change_rationale": null,
+        "acceptance_criteria": [
+          "hi check names the exact file and section when an Intent section still holds the template comment (for example hi/perf.md: Intent section is still the template comment), instead of a file-agnostic note; the agent boundary around hi/ is documented in AGENTS.md (what an agent may write via CLI vs what is human-only)"
+        ],
+        "dependencies": [],
+        "supersedes": [],
+        "answers": {
+          "architecture_risk": "no",
+          "constraints": "none",
+          "public_contract": "no"
+        }
+      },
+      "approved_delta_digests": {
+        "check": "95f46fcbeb0b4f4aa7fe8881c0e4220775755ffdd3fd208b4e4278f841c3e0c0"
+      },
+      "approved_delta_bases": {},
+      "relayed_by": {
+        "decided_by": "0xLeif",
+        "words": "I approve and yes let's try those",
+        "where": "pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 12:29 America/Denver — Leif approved wave-2 batch 1 including the hi #28 rider (REQ-check-017 template-comment Intent naming + AGENTS.md agent-boundary docs; --drafted-by CLI out of scope); this is batch item 4's scope gate",
+        "recorded_by": "GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi)"
+      }
+    }
+  ],
   "reopenings": []
 }
