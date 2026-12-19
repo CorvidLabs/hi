@@ -45,6 +45,46 @@
         "where": "pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 12:29 America/Denver — Leif approved wave-2 batch 1 including the hi #28 rider (REQ-check-017 template-comment Intent naming + AGENTS.md agent-boundary docs; --drafted-by CLI out of scope); this is batch item 4's scope gate",
         "recorded_by": "GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi)"
       }
+    },
+    {
+      "gate": "definition",
+      "actor": "0xLeif",
+      "timestamp": 1797720888,
+      "digest": "6803d376a0338b3679871e1392e47545992450f4fce230a89c7698358163258e",
+      "note": "relayed=pi chat; decided-by=0xLeif; words=Approve, docs ride as-is (Recommended); where=pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 14:55:00 America/Denver, coordinator interview question 4 ('fix-28 scope (hi) — REQ-check-017 + AGENTS.md boundary docs?'), Leif selected 'Approve, docs ride as-is (Recommended)' (verbatim option label; checker verified transcript line 3518, Q4 answer 21:55:00Z); supersedes the void 12:29-cited record; chough correction in timeline; recorded-by=GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi)",
+      "approved_scope": {
+        "schema_version": 1,
+        "change_id": "fix-28",
+        "title": "Fix 28",
+        "description": "fix 28",
+        "kind": "feature",
+        "affected_specs": [
+          "check"
+        ],
+        "affected_paths": [
+          ".chough/cases/",
+          "AGENTS.md",
+          "specs/check/requirements.md",
+          "src/",
+          "tests/"
+        ],
+        "no_spec_change": false,
+        "no_spec_change_rationale": null,
+        "acceptance_criteria": [
+          "hi check names the exact file and section when an Intent section still holds the template comment (for example hi/perf.md: Intent section is still the template comment), instead of a file-agnostic note; the agent boundary around hi/ is documented in AGENTS.md (what an agent may write via CLI vs what is human-only)"
+        ],
+        "dependencies": [],
+        "supersedes": [],
+        "answers": {
+          "architecture_risk": "no",
+          "constraints": "none",
+          "public_contract": "no"
+        }
+      },
+      "approved_delta_digests": {
+        "check": "95f46fcbeb0b4f4aa7fe8881c0e4220775755ffdd3fd208b4e4278f841c3e0c0"
+      },
+      "approved_delta_bases": {}
     }
   ],
   "reopenings": []
