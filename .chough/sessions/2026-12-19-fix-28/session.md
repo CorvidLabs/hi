@@ -19,9 +19,13 @@ files: []
 observations: []
 bugs: []
 blockers: []
-waiting_on_human: []
+waiting_on_human:
+  - gate: "Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)"
+    holds: plan
+    drives: approve
+    opened: 2026-12-19T20:55:13Z
 run_consents: []
-next: Read scoped intent and native status, then choose the next action within the authorized scope.
+next: Waiting for scope approval of fix-28
 ---
 # Fix 28: hi check names file+section for empty Intent; agent boundary documented
 
@@ -47,4 +51,10 @@ Fix 28: hi check names file+section for empty Intent; agent boundary documented
   - by: unknown agent (hc t27g)
 - 2026-12-19T20:52:33Z · advance · design → plan ·  ^t-152874
   - revision: 2d174b05a10d5e73250815acaa7d2af8340fa0e8
+  - by: unknown agent (hc t27g)
+- 2026-12-19T20:55:13Z · gate-opened · plan → plan · Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part) ^t-883062
+  - native_change: fix-28
+  - revision: d85d4b70e2b2bba85d83fccb5f4c466d0c386c5a
+  - holds: plan
+  - drives: approve
   - by: unknown agent (hc t27g)
