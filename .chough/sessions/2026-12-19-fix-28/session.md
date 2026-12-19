@@ -72,3 +72,13 @@ Fix 28: hi check names file+section for empty Intent; agent boundary documented
 - 2026-12-19T22:04:33Z · correction · plan → plan · The 12:29 citation was MISATTRIBUTED (herdr shortlist, not wave-2; transcript jsonl line 2873) — that record is void. REDO: Leif approved THIS scope by number in the coordinator interview, pi chat 01a289c2, 2026-12-19 ~15:05 America/Denver, answering '4. fix-28 scope (hi) — REQ-check-017: hi check names exact file + Intent section for template-comment Intent; AGENTS.md agent-boundary docs ride as uncriterion documentation?' with 'Approve, docs ride as-is (Recommended)'. Recorded by GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi); misattribution owned by t1x6 as a gate violation. ^t-3ac32d
   - corrects: ^t-a994fb
   - by: unknown agent (hc t1x6)
+
+### 2026-12-19 — precision note on the approval citation (append-only; t1x6 word)
+
+The correction above anchors the approval at "~15:05 America/Denver". The
+actual anchor is **14:55:00 America/Denver** (2026-12-19T21:55:00.039Z, pi
+chat 01a289c2-aa70-74fc-b05b-36f1490eb102, jsonl line 3518). The correction
+also paraphrased the question; verbatim: "4. fix-28 scope (hi) — REQ-check-017
++ AGENTS.md boundary docs?" — Leif selected "Approve, docs ride as-is
+(Recommended)", his own selection in his own chat. The paraphrase caveat is
+recorded here so the citation resolves exactly; no earlier entry is rewritten.
