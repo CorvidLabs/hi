@@ -8,8 +8,8 @@ status = "active"
 track = "functional"
 method = "automated"
 criteria = ["CHECK-3", "CAPTURE-12"]
-requirements = ["REQ-check-015"]
-paths = ["src/check.rs", "tests/check.rs"]
+requirements = ["REQ-check-015", "REQ-check-017"]
+paths = ["src/check.rs", "tests/cli.rs"]
 environments = ["local-macos-arm64"]
 artifacts = ["test-log"]
 steps = ["Capture a criterion into a family file leaving the template comment in Intent", "Run hi check, text and --json"]
@@ -17,6 +17,6 @@ expected = ["The note message names hi/<file> and the Intent section", "The note
 
 [case.bind]
 adapter = "command"
-argv = ["cargo", "test", "--locked", "--test", "check", "--", "--exact", "an_intent_section_still_holding_the_template_comment_is_named_with_its_file_and_section"]
+argv = ["cargo", "test", "--locked", "--test", "cli", "--", "--exact", "an_intent_section_still_holding_the_template_comment_is_named_with_its_file_and_section"]
 expect_output = ["running 1 test", "test result: ok"]
 timeout_seconds = 300
