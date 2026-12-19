@@ -1,0 +1,22 @@
+profile = "chough-testing/1"
+module = "check"
+
+[[case]]
+id = "TC-check-empty-intent-names-file-and-section"
+title = "An Intent section still holding the template comment yields a note naming the file and section, kind no-product-why, exit code unchanged"
+status = "active"
+track = "functional"
+method = "automated"
+criteria = ["CHECK-3", "CAPTURE-12"]
+requirements = ["REQ-check-015"]
+paths = ["src/report.rs", "tests/check.rs"]
+environments = ["local-macos-arm64"]
+artifacts = ["test-log"]
+steps = ["Capture a criterion into a family file leaving the template comment in Intent", "Run hi check, text and --json"]
+expected = ["The note message names hi/<file> and the Intent section", "The note kind is no-product-why", "The exit code is unchanged", "--json carries the same message"]
+
+[case.bind]
+adapter = "command"
+argv = ["cargo", "test", "--locked", "--test", "check", "--", "--exact", "an_intent_section_still_holding_the_template_comment_is_named_with_its_file_and_section"]
+expect_output = ["running 1 test", "test result: ok"]
+timeout_seconds = 300
