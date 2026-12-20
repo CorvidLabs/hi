@@ -7,11 +7,11 @@
   "title": "Fix 28",
   "description": "fix 28",
   "kind": "feature",
-  "state": "verifying",
+  "state": "accepted",
   "canonical_applied": true,
   "base_commit": "2d174b05a10d5e73250815acaa7d2af8340fa0e8",
   "created_at": 1797713553,
-  "updated_at": 1797737373,
+  "updated_at": 1797737391,
   "affected_specs": [
     "check"
   ],

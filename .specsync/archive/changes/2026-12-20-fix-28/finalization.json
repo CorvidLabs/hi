@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "change_id": "fix-28",
+  "implementation_commit": "a1a2f7e0e4564e48a262fe9a5ddb648a01ff78db",
+  "implementation_tree": "be5bf8dd1e170b0b20d96c02968adeee47d4582f",
+  "contract_digest": "f6883f436142ec6d6a40a08ca2712bb02191f765f8f98264f995cd972309da6d",
+  "workspace_digest": "f67658d2f9e749ea374ee8a57f595a693006fb4598607982d84cfc4dfd02bb2f",
+  "closing_digest": "fee62f931c10d96d43b43b45d4b60c0507cd7fb3e08b1dc8bf30e4b62e83a715",
+  "review_digest": "80a160cf0b8b7b56fedfb73916ded0cd9b5b2a0faf3fcbfb5c11f74decaaaf37",
+  "finalization_digest": "8f5e13d3ace40bc87157aeef0c622bf48d0eb1f12722a3f028008566d759380b",
+  "timestamp": 1797737391
+}

@@ -1,6 +1,6 @@
 ---
 id: fix-28
-state: verifying
+state: archived
 type: feature
 base_commit: 2d174b05a10d5e73250815acaa7d2af8340fa0e8
 ---

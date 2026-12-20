@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "workflow_version": 3,
+  "workflow_origin_version": 2,
+  "id": "fix-28",
+  "slug": "fix-28",
+  "title": "Fix 28",
+  "description": "fix 28",
+  "kind": "feature",
+  "state": "archived",
+  "canonical_applied": true,
+  "base_commit": "2d174b05a10d5e73250815acaa7d2af8340fa0e8",
+  "created_at": 1797713553,
+  "updated_at": 1797737394,
+  "affected_specs": [
+    "check"
+  ],
+  "affected_paths": [
+    ".chough/cases/check.fix-28-empty-intent.cases.toml",
+    "AGENTS.md",
+    "specs/check/requirements.md",
+    "src/check.rs",
+    "tests/cli.rs"
+  ],
+  "no_spec_change": false,
+  "no_spec_change_rationale": null,
+  "acceptance_criteria": [
+    "hi check names the exact file and section when an Intent section still holds the template comment (for example hi/perf.md: Intent section is still the template comment), instead of a file-agnostic note; the agent boundary around hi/ is documented in AGENTS.md (what an agent may write via CLI vs what is human-only)"
+  ],
+  "selected_artifacts": [
+    "context",
+    "requirements",
+    "plan",
+    "tasks",
+    "testing",
+    "docs",
+    "design"
+  ],
+  "dependencies": [],
+  "answers": {
+    "architecture_risk": "no",
+    "constraints": "The two script copies and the two workflow copies stay byte-identical (REQ-cli-070, enforced by tests/github_labels.rs). The existing tests assert stdout.contains('stage=none'), so the new message keeps that substring. The annotation is a ::warning:: and must not fail the job: documentation-only pull requests stay green. The label-sync block, the seven label rows and the actions/checkout pin stay unchanged. tasks.md lists human gates as plain text, no unchecked boxes.",
+    "public_contract": "no"
+  }
+}

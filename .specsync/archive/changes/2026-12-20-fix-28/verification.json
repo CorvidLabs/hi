@@ -1,0 +1,124 @@
+{
+  "timestamp": 1797737372,
+  "commit": "a1a2f7e0e4564e48a262fe9a5ddb648a01ff78db",
+  "contract_digest": "f6883f436142ec6d6a40a08ca2712bb02191f765f8f98264f995cd972309da6d",
+  "execution_digest": "2aa941a1701ef91219134003ee30bb5f9e1e68c51842d91d029cac27a21f0e3d",
+  "workspace_digest": "f67658d2f9e749ea374ee8a57f595a693006fb4598607982d84cfc4dfd02bb2f",
+  "acceptance_input_digest": "d3145f1c145c49d36c9e0e205780e67ecf3338d93ad6a314e1ebd73404d3a1df",
+  "acceptance_manifest": {
+    "schema_version": 1,
+    "entries": [
+      {
+        "path": ".chough/cases/check.fix-28-empty-intent.cases.toml",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "27328ffd6005d7d9ae69e93a5821b082b7d658bc388071fee3a72b65a7e37e20",
+        "entry_digest": "7478b68882b5e4f1d64c0b2c18bfbf1262be4abf560e6e710413d3d6dd91bd9b",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "AGENTS.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "4013f8a3ccb205e58b6bd4a2ac7870532cf101d49017c7660632196519b53346",
+        "entry_digest": "e08b23c12fda5c49668a0105a0f9f00789939f6497c19c74d8a2eeced1276ede",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "specs/check/check.spec.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "b19af94b2851e006b4f5274b32d79e753562fadc31f53fc816cfa8ce4da652d2",
+        "entry_digest": "debafd0c61a23f6c5a6894bbe2fb2de32ab949538244c33f321727a450cd84a9",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "specs/check/context.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "efd2258cd6dd02fbce6755e13786811d9579ffd570f9d33ec9d298b089c4a53d",
+        "entry_digest": "0b13180a079266a7f63a77fabb34b5ebdeddec5266cd463f4263093a34c564fc",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "specs/check/history/fix-28.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "049b3bdf693996dcdea66c644f2b56265456d6b21f198cc158d54eda83c0a999",
+        "entry_digest": "b74cb324a9654c3a9e585efd6abd717631eb6556191bfa8cca5b1db3a5ddc2e5",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "specs/check/requirements.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "ebcc0366ccc0147008ba079783c8d9cc401b24ac3599176b50f8feddfc633343",
+        "entry_digest": "112cc2e91278073429eaea4f1a340db4f7390698c84a610022316688a4c77634",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "specs/check/tasks.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "d20d991310dc12cb1ea91b22f9b8abf79e787e629cb850368deaa7a5751b86ed",
+        "entry_digest": "9418a4077530b25480cc07310e64869c441683f60bab751842c550206a2ca4fb",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "specs/check/testing.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "9bf235c4a666a72a102a58f3cc83f27017091c7fcf29420055eabd1c0f66f49b",
+        "entry_digest": "ea037cd5ff477ba5aee99b1497bdb37c758e1a4113deeaef587d2c906c74b034",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "src/check.rs",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "4c1c7aaf8345ef4d275665dab9b9a63cd84f699380098de45e23114b14879e0e",
+        "entry_digest": "1829ab4ece131dddf390897d40512ca00af04186e7a93cc8a008a8b6d92b8fa2",
+        "owners": [
+          "check"
+        ]
+      },
+      {
+        "path": "tests/cli.rs",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "c3ce2f27a6d5c0ca40c5b82e4692c24fad14431e6bd044f036435a1e8078c042",
+        "entry_digest": "12740f7616e9a714e09e362dddf23109f94204af259f4c54a93a7db860c5391f",
+        "owners": [
+          "@exact:test"
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "commands": [
+    {
+      "command": "specsync check --spec check --spec cli",
+      "success": true,
+      "exit_code": 0
+    }
+  ],
+  "requirement_ids": [
+    "REQ-check-017"
+  ]
+}
