@@ -5,7 +5,7 @@ aliases: [fix-28]
 objective: "Fix 28: hi check names file+section for empty Intent; agent boundary documented"
 intent_scope: check
 modules: []
-stage: accept
+stage: done
 stage_status: active
 iteration: 1
 callers: []
@@ -21,7 +21,7 @@ bugs: []
 blockers: []
 waiting_on_human: []
 run_consents: []
-next: Continue accept
+next: Continue done
 ---
 # Fix 28: hi check names file+section for empty Intent; agent boundary documented
 
@@ -97,3 +97,33 @@ recorded here so the citation resolves exactly; no earlier entry is rewritten.
   - gate: native:verifying
   - revision: 801947003619e510860e4b73536c4005f2731411
   - by: unknown agent (hc t27g)
+- 2026-12-20T03:29:58Z · direct-native-write · accept → accept · fix-28's lifecycle records changed outside Chough: state.json changed, approvals.json changed; state verifying → draft ^t-c1599f
+  - native_change: fix-28
+  - revision: 657432057c3cb226c96578197c57163092ae517c
+  - direct_write:
+    - change: fix-28
+    - files:
+      - state.json: changed
+      - approvals.json: changed
+    - before_state: verifying
+    - after_state: draft
+  - by: unknown agent (hc t1x6)
+- 2026-12-20T03:29:58Z · direct-native-write · accept → accept · fix-28's lifecycle records changed outside Chough: state.json changed, review.json added, review-attempts.json added, verification.json changed, verification-attempts.json changed; state approved → verifying ^t-16fed8
+  - native_change: fix-28
+  - revision: 657432057c3cb226c96578197c57163092ae517c
+  - direct_write:
+    - change: fix-28
+    - files:
+      - state.json: changed
+      - review.json: added
+      - review-attempts.json: added
+      - verification.json: changed
+      - verification-attempts.json: changed
+    - before_state: approved
+    - after_state: verifying
+  - by: unknown agent (hc t1x6)
+- 2026-12-20T03:29:58Z · advance · accept → done · native:archived ^t-4d504b
+  - native_change: fix-28
+  - gate: native:archived
+  - revision: 657432057c3cb226c96578197c57163092ae517c
+  - by: unknown agent (hc t1x6)
