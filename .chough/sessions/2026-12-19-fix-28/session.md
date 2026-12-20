@@ -5,7 +5,7 @@ aliases: [fix-28]
 objective: "Fix 28: hi check names file+section for empty Intent; agent boundary documented"
 intent_scope: check
 modules: []
-stage: plan
+stage: accept
 stage_status: active
 iteration: 1
 callers: []
@@ -21,7 +21,7 @@ bugs: []
 blockers: []
 waiting_on_human: []
 run_consents: []
-next: "Gate \"Approve the scope of fix-28: REQ-check-017 (hi check names the exact file and Intent section when a family file's Intent still holds the template comment; note kind and exit code unchanged) plus the agent boundary documented in AGENTS.md (issue #28 H1+H2 docs part)\" closed (approved); run `chough stage advance` to move on."
+next: Continue accept
 ---
 # Fix 28: hi check names file+section for empty Intent; agent boundary documented
 
@@ -82,3 +82,18 @@ also paraphrased the question; verbatim: "4. fix-28 scope (hi) — REQ-check-017
 + AGENTS.md boundary docs?" — Leif selected "Approve, docs ride as-is
 (Recommended)", his own selection in his own chat. The paraphrase caveat is
 recorded here so the citation resolves exactly; no earlier entry is rewritten.
+- 2026-12-20T03:25:26Z · advance · plan → build · native:verifying ^t-7de31a
+  - native_change: fix-28
+  - gate: native:verifying
+  - revision: 801947003619e510860e4b73536c4005f2731411
+  - by: unknown agent (hc t27g)
+- 2026-12-20T03:25:26Z · advance · build → test · native:verifying ^t-24dc21
+  - native_change: fix-28
+  - gate: native:verifying
+  - revision: 801947003619e510860e4b73536c4005f2731411
+  - by: unknown agent (hc t27g)
+- 2026-12-20T03:25:26Z · advance · test → accept · native:verifying ^t-2ed6c8
+  - native_change: fix-28
+  - gate: native:verifying
+  - revision: 801947003619e510860e4b73536c4005f2731411
+  - by: unknown agent (hc t27g)
