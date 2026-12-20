@@ -90,6 +90,24 @@
       "requirement_ids": [
         "REQ-check-017"
       ]
+    },
+    {
+      "timestamp": 1797737372,
+      "commit": "a127028724a80588d5b2dd6654f855aff2d8f958",
+      "contract_digest": "f6883f436142ec6d6a40a08ca2712bb02191f765f8f98264f995cd972309da6d",
+      "execution_digest": "2aa941a1701ef91219134003ee30bb5f9e1e68c51842d91d029cac27a21f0e3d",
+      "workspace_digest": "f67658d2f9e749ea374ee8a57f595a693006fb4598607982d84cfc4dfd02bb2f",
+      "passed": true,
+      "commands": [
+        {
+          "command": "specsync check --spec check --spec cli",
+          "success": true,
+          "exit_code": 0
+        }
+      ],
+      "requirement_ids": [
+        "REQ-check-017"
+      ]
     }
   ]
 }
