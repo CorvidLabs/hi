@@ -1411,11 +1411,12 @@ fn the_first_capture_starts_the_product_intent_file() {
         "and the list is true from the first capture:\n{intent}"
     );
 
-    // check mentions it while it is still unwritten, and never fails.
+    // check mentions it while it is still unwritten, and never fails. The
+    // note names the file and what is missing in it (REQ-check-017).
     let check = repo.run(&["check"]);
     assert!(check.status.success());
     assert!(
-        stdout(&check).contains("no product-level why"),
+        stdout(&check).contains("INTENT.md: the product-level why is still the template comment"),
         "{}",
         stdout(&check)
     );
@@ -1721,6 +1722,79 @@ fn check_json_carries_its_notes_as_a_list_with_codes() {
     assert!(
         value["note"].is_null(),
         "the joined string is gone, not kept beside the list: {json}"
+    );
+}
+
+#[test]
+fn an_intent_section_still_holding_the_template_comment_is_named_with_its_file_and_section() {
+    // issue #28: a capture into a new family file left the template comment in
+    // its Intent, and `hi check` answered with one file-agnostic sentence about
+    // INTENT.md, so the incomplete doc read as nobody's business. The note now
+    // names the file and the section it is about (REQ-check-017, CHECK-3).
+    let repo = Repo::with_chat("named-empty-intent");
+    let cap = repo.run(&["PERF-1", "The report finishes before I close the tab"]);
+    assert!(cap.status.success(), "{}", stderr(&cap));
+    assert!(
+        repo.read("hi/perf.md").contains("Write it as a person"),
+        "the capture leaves the template comment in Intent"
+    );
+
+    // Text: the note names the file and the section. The exit code is
+    // unchanged: a note is never a failure (REQ-check-015, CHECK-1).
+    let out = repo.run(&["check"]);
+    assert!(out.status.success(), "{}", stderr(&out));
+    let text = stdout(&out);
+    assert!(
+        text.contains("hi/perf.md: Intent section is still the template comment"),
+        "{text}"
+    );
+
+    // --json carries the same message under the same kind.
+    let json = repo.run(&["check", "--json"]);
+    assert!(json.status.success(), "{}", stderr(&json));
+    let value: serde_json::Value = serde_json::from_str(&stdout(&json)).expect("valid json");
+    let notes = value["notes"].as_array().expect("notes is a list");
+    let note = notes
+        .iter()
+        .find(|n| {
+            n["message"]
+                .as_str()
+                .map(|m| m.starts_with("hi/perf.md"))
+                .unwrap_or(false)
+        })
+        .expect("a note naming hi/perf.md");
+    assert_eq!(note["kind"].as_str(), Some("no-product-why"));
+    assert_eq!(
+        note["message"].as_str(),
+        Some("hi/perf.md: Intent section is still the template comment")
+    );
+}
+
+#[test]
+fn an_empty_intent_is_named_with_the_file_and_section_too() {
+    // "or is otherwise empty" (REQ-check-017): a family file whose Intent holds
+    // nothing at all, and an INTENT.md with no prose and no template comment
+    // left in it, are named the same way — file and section, never a sentence
+    // that points somewhere else.
+    let repo = Repo::with_chat("empty-intent");
+    repo.write(
+        "hi/perf.md",
+        "---\nhi: 1\nfamilies: [PERF]\n---\n\n# Perf\n\n## Intent\n\n## Criteria\n\n- **PERF-1**  The report finishes.\n",
+    );
+    repo.write(
+        "INTENT.md",
+        "# P\n\n## Features\n\n<!-- hi:index -->\n- [chat](hi/chat.md): SEND (1 criterion)\n- [perf](hi/perf.md): PERF (1 criterion)\n<!-- /hi:index -->\n",
+    );
+    let out = repo.run(&["check"]);
+    assert!(out.status.success(), "{}", stderr(&out));
+    let text = stdout(&out);
+    assert!(
+        text.contains("hi/perf.md: Intent section is empty"),
+        "{text}"
+    );
+    assert!(
+        text.contains("INTENT.md: the product-level why is empty"),
+        "{text}"
     );
 }
 

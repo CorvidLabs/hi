@@ -73,13 +73,15 @@ serialize_as_code!(Kind);
 /// on to, so it is chosen for what the note is about rather than for how it
 /// currently reads.
 ///
-/// Two conditions share `NoProductWhy` because they ask for the same thing —
-/// write the why — while `IndexBehind` and `IndexMarkers` are separate because
+/// Conditions share `NoProductWhy` when they ask for the same thing — write
+/// the why — whichever file is missing it: the product-level one, or a family
+/// file's Intent section. `IndexBehind` and `IndexMarkers` are separate because
 /// one is fixed by running `hi index` and the other by editing the markers by
 /// hand. The code names the remedy, not the sentence.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum NoteKind {
-    /// No `INTENT.md`, or one with no human prose in it yet.
+    /// No `INTENT.md`, one with no human prose in it yet, or a family file
+    /// whose Intent section is still the template comment or empty.
     NoProductWhy,
     /// `INTENT.md`'s generated feature list is behind what is captured.
     IndexBehind,
@@ -155,17 +157,54 @@ impl Report {
     }
 }
 
-/// What to say about the product-level intent, if anything.
-fn product_intent_note(workspace: &Workspace) -> Option<Note> {
-    if workspace.docs.is_empty() {
+/// The question `hi` writes into a new family file's `## Intent` and into a
+/// new `INTENT.md`. A section still holding it has no human words in it yet.
+/// The phrase is what tells the two unwritten states apart in the note: the
+/// template `hi` wrote and nobody replaced, or a section emptied of everything.
+const FAMILY_INTENT_QUESTION: &str = "What is this for, and what should it feel like?";
+const PRODUCT_INTENT_QUESTION: &str = "What is this product for, holistically";
+
+/// What an unwritten Intent section still holds, or `None` when human prose is
+/// there and there is nothing to say.
+fn unwritten_intent(raw: &str, question: &str) -> Option<&'static str> {
+    if !crate::view::strip_comments(raw).trim().is_empty() {
         return None;
+    }
+    Some(if raw.contains(question) {
+        "is still the template comment"
+    } else {
+        "is empty"
+    })
+}
+
+/// What to say about the product-level intent, if anything.
+///
+/// Every file whose Intent is unwritten gets its own note naming that file and
+/// its section. It used to be one file-agnostic sentence about `INTENT.md`,
+/// which an agent that had just captured into a new family file read as
+/// somebody else's business and committed the incomplete doc (issue #28, hi:
+/// CHECK-3, REQ-check-017). The kind stays `no-product-why` and none of these
+/// moves the exit code (REQ-check-015, CHECK-1).
+fn product_intent_notes(workspace: &Workspace) -> Vec<Note> {
+    let mut notes = Vec::new();
+    for doc in &workspace.docs {
+        if let Some(state) = unwritten_intent(&doc.intent, FAMILY_INTENT_QUESTION) {
+            notes.push(Note::new(
+                NoteKind::NoProductWhy,
+                format!("{}: Intent section {state}", workspace.rel(&doc.path)),
+            ));
+        }
+    }
+    if workspace.docs.is_empty() {
+        return notes;
     }
     let path = workspace.intent_path();
     let Ok(raw) = std::fs::read_to_string(&path) else {
-        return Some(Note::new(
+        notes.push(Note::new(
             NoteKind::NoProductWhy,
             "no INTENT.md yet. `hi index` starts one for the product-level why",
         ));
+        return notes;
     };
     // Strip the generated index and the starter comment; if nothing human is
     // left, the why has not been written.
@@ -179,12 +218,18 @@ fn product_intent_note(workspace: &Workspace) -> Option<Note> {
         .join("")
         .trim()
         .to_string();
-    prose.is_empty().then(|| {
-        Note::new(
+    if prose.is_empty() {
+        let state = if raw.contains(PRODUCT_INTENT_QUESTION) {
+            "is still the template comment"
+        } else {
+            "is empty"
+        };
+        notes.push(Note::new(
             NoteKind::NoProductWhy,
-            format!("{} has no product-level why yet", workspace.rel(&path)),
-        )
-    })
+            format!("{}: the product-level why {state}", workspace.rel(&path)),
+        ));
+    }
+    notes
 }
 
 /// Run every structural check across the workspace.
@@ -368,10 +413,7 @@ pub fn run(workspace: &Workspace) -> Result<Report> {
     }
     problems.sort_by(|a, b| a.file.cmp(&b.file).then(a.line.cmp(&b.line)));
 
-    let mut notes: Vec<Note> = Vec::new();
-    if let Some(note) = product_intent_note(workspace) {
-        notes.push(note);
-    }
+    let mut notes = product_intent_notes(workspace);
     // The first thing check nags about that hi itself maintains. Capture and
     // retire keep the generated list current, so the one way left to make it
     // wrong is to type a criterion straight into a file, which FILE-14 allows

@@ -11,3 +11,7 @@ Run product checks separately from canonical `specsync check --force --strict`, 
 Have a human inspect the current implementation, change package, applicable canonical delta and evidence before recording `change review --reviewer` with their real identity. Capture observed lessons, actual evidence, applicability limits and remaining questions in the native change context and existing lesson surfaces. Finalize/archive on the same PR only after genuine review and verification. Do not commit between review and finalization. A definition approval or agent review is not human implementation review.
 
 Preserve existing product checks and stronger risk/provenance policy. Missing prerequisites or skipped tests remain explicit limitations. Never modify credentials, branch protections, production services or deployment state to qualify a change.
+
+## Agent boundary around `hi/**`
+
+Agents may run hi's CLI: capture a criterion with an explicit id (`hi <FAMILY>-<n> "<sentence>"`), run `hi check`, and run `hi index`. The Intent prose — the product-level why in `INTENT.md` and each family file's `## Intent` section — is human-only, and so is any hand-edit of a `hi/**` file. An agent asked to draft intent prose proposes it in chat for the human to capture. An attributed CLI path (`--drafted-by`) is future work; it is not licensed by this boundary.

@@ -168,12 +168,14 @@ does that itself on every capture and every `hi retire`, so the list is true wit
 remembering `hi index`. If it cannot — you broke a marker, or hi cannot read the file at all — it
 says so, leaves every byte where it is, and your capture still succeeds, because the criterion is
 already stored. Delete the list and it stays deleted: `hi index` is how you ask for one back. Until you have written that why, `hi check`
-mentions it, as a note and never as a failure:
+mentions it, as a note and never as a failure, naming the file and the section that are still
+unwritten:
 
 ```console
 $ hi check
 2 criteria · 1 family · 1 file
-note: INTENT.md has no product-level why yet
+note: hi/checkout.md: Intent section is still the template comment
+note: INTENT.md: the product-level why is still the template comment
 ```
 
 A new id just works. An id that is already taken refuses, and never overwrites it:
@@ -357,7 +359,9 @@ not the cardinality of the list, which is why a seventh was still admissible in 
 is a 2.0. [HI-1.md](HI-1.md) is the contract.
 
 It also prints notes, which are never failures and never move the exit code: that you have not
-written the product-level why yet, that a retired criterion never said why it was retired, and that
+written the product-level why yet — every unwritten Intent gets its own note naming the file and
+the section, so one reads as `hi/perf.md: Intent section is still the template comment` instead of
+pointing at `INTENT.md` — that a retired criterion never said why it was retired, and that
 `INTENT.md`'s feature list is behind what is captured. The last one has a single cause, since the
 verbs keep that list current themselves: you typed a criterion straight into a file, which hi has
 always let you do. Run `hi index` and it goes away.

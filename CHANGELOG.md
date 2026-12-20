@@ -20,6 +20,11 @@ refused rather than read as this one.
 
 ### Changed
 
+- The no-product-why note names the file and the section it is about: a family file whose Intent
+  still holds the template comment is named as `hi/perf.md: Intent section is still the template
+  comment` instead of one file-agnostic sentence about `INTENT.md`, and an empty `INTENT.md` keeps
+  its note, now naming the file and the why as well. The kind stays `no-product-why` and the exit
+  code is untouched (REQ-check-015); `--json` carries the same message (REQ-check-017, CHECK-3).
 - The refusal for a scope that matches nothing names an id as the fourth thing a scope can be.
 - A scope shaped like an id that is not one, such as `SEND-01`, is refused with the reason, the
   way capture refuses it.
