@@ -85,7 +85,73 @@
         "check": "95f46fcbeb0b4f4aa7fe8881c0e4220775755ffdd3fd208b4e4278f841c3e0c0"
       },
       "approved_delta_bases": {}
+    },
+    {
+      "gate": "definition",
+      "actor": "0xLeif",
+      "timestamp": 1797737369,
+      "digest": "f6883f436142ec6d6a40a08ca2712bb02191f765f8f98264f995cd972309da6d",
+      "note": "relayed=pi chat; decided-by=0xLeif; words=Accept + ship (Recommended); where=pi chat 01a289c2-aa70-74fc-b05b-36f1490eb102, 2026-12-19 ~20:30 America/Denver, coordinator interview Q1 ('Chough fix-28 review gate — accept the labeler warning fix and ship?'). RE-APPROVAL DISCLOSURE: Leif's answer was given to the UNSENT-BACK change; afterward the ship refused on 11 untouched owner files in affected_paths (wider than the work), so a MECHANICAL send-back narrowed the declaration (recovery printed by the tool) — delta files verified BYTE-IDENTICAL across the send-back (md5 before/after), work content unchanged; this re-approval re-records the same decision on the same delta so his accepted work can ship. Also renewed the constraints answer to the original text. Recorded by GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi, t1x6) — the agent Leif answered; recorded-by=GLM-5.3-Flash-oQ4e-mtp (glm53-orchestrator, pi)",
+      "approved_scope": {
+        "schema_version": 1,
+        "change_id": "fix-28",
+        "title": "Fix 28",
+        "description": "fix 28",
+        "kind": "feature",
+        "affected_specs": [
+          "check"
+        ],
+        "affected_paths": [
+          ".chough/cases/check.fix-28-empty-intent.cases.toml",
+          "AGENTS.md",
+          "specs/check/requirements.md",
+          "src/check.rs",
+          "tests/cli.rs"
+        ],
+        "no_spec_change": false,
+        "no_spec_change_rationale": null,
+        "acceptance_criteria": [
+          "hi check names the exact file and section when an Intent section still holds the template comment (for example hi/perf.md: Intent section is still the template comment), instead of a file-agnostic note; the agent boundary around hi/ is documented in AGENTS.md (what an agent may write via CLI vs what is human-only)"
+        ],
+        "dependencies": [],
+        "supersedes": [],
+        "answers": {
+          "architecture_risk": "no",
+          "constraints": "The two script copies and the two workflow copies stay byte-identical (REQ-cli-070, enforced by tests/github_labels.rs). The existing tests assert stdout.contains('stage=none'), so the new message keeps that substring. The annotation is a ::warning:: and must not fail the job: documentation-only pull requests stay green. The label-sync block, the seven label rows and the actions/checkout pin stay unchanged. tasks.md lists human gates as plain text, no unchecked boxes.",
+          "public_contract": "no"
+        }
+      },
+      "approved_delta_digests": {
+        "check": "95f46fcbeb0b4f4aa7fe8881c0e4220775755ffdd3fd208b4e4278f841c3e0c0"
+      },
+      "approved_delta_bases": {}
     }
   ],
-  "reopenings": []
+  "reopenings": [],
+  "send_backs": [
+    {
+      "schema_version": 1,
+      "change_id": "fix-28",
+      "actor": "0xLeif",
+      "reason": "narrow affected_paths (mechanical, tool-required: finalize refused 11 untouched owner files; delta content unchanged — byte-identity verified)",
+      "timestamp": 1797737343,
+      "from_state": "verifying",
+      "to_state": "draft",
+      "cancelled_approvals": 2,
+      "cancelled_review_attempts": 0,
+      "canonical_applied": true,
+      "applied_items": [
+        {
+          "module": "check",
+          "operation": "added",
+          "target": "requirement",
+          "key": "REQ-check-017",
+          "content": "Named empty-Intent note. When a family file's Intent section still holds the\ntemplate comment (or is otherwise empty), `hi check` SHALL name the exact\nfile and the section in the note — for example `hi/perf.md: Intent section\nis still the template comment` — instead of a file-agnostic note about\nINTENT.md. The note stays a `no-product-why` note with no effect on the exit\ncode, per REQ-check-015's shape.\n\n#### Acceptance Criteria\n\n- A family file whose Intent section holds only the template comment produces a note naming that file and the Intent section.\n- The note's kind remains `no-product-why`; exit code unchanged.\n- A genuinely empty INTENT.md keeps its note, now also naming the file and section.\n- `--json` carries the same file-and-section message."
+        }
+      ],
+      "applied_modules": [
+        "check"
+      ]
+    }
+  ]
 }

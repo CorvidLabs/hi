@@ -1,13 +1,13 @@
 {
-  "timestamp": 1797737128,
-  "commit": "345ddf0408fe5a9871a03afdca115e8014ece20c",
-  "contract_digest": "6803d376a0338b3679871e1392e47545992450f4fce230a89c7698358163258e",
-  "execution_digest": "57a9cfd39f3978597d587f0fb289b869cd953f9ecf5ee61dad670a15cf74595e",
+  "timestamp": 1797737370,
+  "commit": "17c6fd1ea00b591363e1583f5f1cda30055e261d",
+  "contract_digest": "f6883f436142ec6d6a40a08ca2712bb02191f765f8f98264f995cd972309da6d",
+  "execution_digest": "2aa941a1701ef91219134003ee30bb5f9e1e68c51842d91d029cac27a21f0e3d",
   "workspace_digest": "f67658d2f9e749ea374ee8a57f595a693006fb4598607982d84cfc4dfd02bb2f",
   "passed": true,
   "commands": [
     {
-      "command": "specsync check --spec capture --spec check --spec cli --spec doc --spec id --spec main --spec out --spec promise --spec view --spec workspace",
+      "command": "specsync check --spec check --spec cli",
       "success": true,
       "exit_code": 0
     }

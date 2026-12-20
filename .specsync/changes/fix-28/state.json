@@ -11,16 +11,16 @@
   "canonical_applied": true,
   "base_commit": "2d174b05a10d5e73250815acaa7d2af8340fa0e8",
   "created_at": 1797713553,
-  "updated_at": 1797737129,
+  "updated_at": 1797737371,
   "affected_specs": [
     "check"
   ],
   "affected_paths": [
-    "src/",
-    "tests/",
-    ".chough/cases/",
+    ".chough/cases/check.fix-28-empty-intent.cases.toml",
+    "AGENTS.md",
     "specs/check/requirements.md",
-    "AGENTS.md"
+    "src/check.rs",
+    "tests/cli.rs"
   ],
   "no_spec_change": false,
   "no_spec_change_rationale": null,
@@ -39,7 +39,7 @@
   "dependencies": [],
   "answers": {
     "architecture_risk": "no",
-    "constraints": "none",
+    "constraints": "The two script copies and the two workflow copies stay byte-identical (REQ-cli-070, enforced by tests/github_labels.rs). The existing tests assert stdout.contains('stage=none'), so the new message keeps that substring. The annotation is a ::warning:: and must not fail the job: documentation-only pull requests stay green. The label-sync block, the seven label rows and the actions/checkout pin stay unchanged. tasks.md lists human gates as plain text, no unchecked boxes.",
     "public_contract": "no"
   }
 }
