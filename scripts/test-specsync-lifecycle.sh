@@ -70,7 +70,7 @@ printf '#!/bin/sh\nprintf "specsync 6.1.0\\n"\n' > "$scratch/wrong-engine"
 chmod +x "$scratch/wrong-engine"
 real_engine=$engine
 engine=$scratch/wrong-engine
-fail 'wrong version response (stub)' 'Expected specsync 6.1.1'
+fail 'wrong version response (stub)' 'Expected specsync 6.4.4'
 engine=$real_engine
 pass 'read-only archive-ready follow-up'
 echo 'Human-reviewed finalization fixture remains manual; no acceptance was invented.'

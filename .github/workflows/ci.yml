@@ -65,9 +65,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: CorvidLabs/spec-sync@e8fd149d4d9e7b8df9ea1d40d446df67da13f2fa # v6.1.1
+      - uses: CorvidLabs/spec-sync@de62d3fe6f44bc97d5b5a4f64c8e3e2adc300005 # v6.4.4
         with:
-          version: "6.1.1"
+          version: "6.4.4"
           strict: "true"
       - name: Lifecycle regression controls
         run: bash scripts/test-specsync-lifecycle.sh
