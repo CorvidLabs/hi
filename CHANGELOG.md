@@ -10,6 +10,10 @@ refused rather than read as this one.
 
 ## Unreleased
 
+## [1.0.0] 2026-12-21
+
+**1.0.0 freezes the [HI-1.md](HI-1.md) contract.**
+
 ### Added
 
 - `hi export <ID>` exports one criterion with its cases, the criteria it sits under, and the

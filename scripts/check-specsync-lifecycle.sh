@@ -2,7 +2,7 @@
 # Read-only qualification: no approvals, repairs, signing or archival.
 set -euo pipefail
 engine=${SPECSYNC_BIN:-specsync}
-[[ "$("$engine" --version)" == "specsync 6.1.1" ]] || { echo 'Expected specsync 6.1.1' >&2; exit 1; }
+[[ "$("$engine" --version)" == "specsync 6.4.4" ]] || { echo 'Expected specsync 6.4.4' >&2; exit 1; }
 python3 - <<'POLICY'
 import json
 from pathlib import Path

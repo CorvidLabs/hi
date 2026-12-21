@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "workflow_version": 3,
+  "workflow_origin_version": 2,
+  "id": "release-prep-for-hi-1-0-0-version-bump-readme-and-changelog",
+  "slug": "release-prep-for-hi-1-0-0-version-bump-readme-and-changelog",
+  "title": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
+  "description": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
+  "kind": "operations",
+  "state": "archived",
+  "canonical_applied": true,
+  "base_commit": "3879cfb4f93dba994d1fb19c3685a8d5e7e8519c",
+  "created_at": 1797881691,
+  "updated_at": 1797881843,
+  "affected_specs": [],
+  "affected_paths": [
+    "Cargo.toml",
+    "Cargo.lock",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "no_spec_change": true,
+  "no_spec_change_rationale": "Bump human-intent to 1.0.0, update README Status to 1.0.0, and date the 1.0.0 CHANGELOG section; no behavior or contract changes.",
+  "acceptance_criteria": [
+    "Cargo.toml/Cargo.lock at 1.0.0, README and CHANGELOG updated for 1.0.0, fmt/clippy/test green"
+  ],
+  "selected_artifacts": [
+    "context",
+    "plan",
+    "testing"
+  ],
+  "dependencies": [],
+  "answers": {
+    "architecture_risk": "no",
+    "public_contract": "no"
+  }
+}
