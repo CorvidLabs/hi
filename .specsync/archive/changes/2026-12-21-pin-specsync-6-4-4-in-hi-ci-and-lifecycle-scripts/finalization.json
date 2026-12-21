@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "change_id": "pin-specsync-6-4-4-in-hi-ci-and-lifecycle-scripts",
+  "implementation_commit": "bcda23e5981dc45ca57048d1b7c00ad0c5ed3559",
+  "implementation_tree": "02d14ea6eb5ce1ee24e2b9ac9170880bb95d94de",
+  "contract_digest": "544ba56dcb6cf6db9bc49cd7f947fb8176083d224b4202a4967eea4db5e363a4",
+  "workspace_digest": "f0984f8ed4b787a60693ddb43f9b5b407a7256efba6698956c7961b7b1350a0f",
+  "closing_digest": "96930ef3265951189635b91665cdb2f5e0533f48abe0678c9070058079c8f021",
+  "review_digest": "4b68bca7d6e6fa97b86d05ed3c2f7a2a4a850caed0831f5090f8c0ad52653619",
+  "finalization_digest": "0195091b7909c303f46ebb70c29f574209903d5c2959b297cc1a03c4a2403251",
+  "timestamp": 1797882026
+}

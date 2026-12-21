@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797881938,
+  "commit": "bcda23e5981dc45ca57048d1b7c00ad0c5ed3559",
+  "contract_digest": "544ba56dcb6cf6db9bc49cd7f947fb8176083d224b4202a4967eea4db5e363a4",
+  "execution_digest": "e976b7d22fda507733085a0275270622305b86f5e8906cab503645a820ce5178",
+  "workspace_digest": "f0984f8ed4b787a60693ddb43f9b5b407a7256efba6698956c7961b7b1350a0f",
+  "acceptance_input_digest": "fda6505aee3e57ada43b99c14d36f4e0decd24909d60bb239bc71b703e25699e",
+  "acceptance_manifest": {
+    "schema_version": 1,
+    "entries": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "c5d605cdbb291ee14d0d89c76c4b851249850e64f74f9109ae20691b1c9abdd8",
+        "entry_digest": "7f2762e80b1ad27fb52c770bfea6b356d76712ac7703d9ccc9624c6b57da96c2",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "scripts/check-specsync-lifecycle.sh",
+        "kind": "file",
+        "mode": 33261,
+        "payload_digest": "5e990af792ef9ba0f45bbe9dcdcdf64f3ebf6d2bca7b16c6e833129189d8c013",
+        "entry_digest": "1ff4478bc9a0704f498487ead921f38235a3e74890135fab18913b7b580f3c8c",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "scripts/test-specsync-lifecycle.sh",
+        "kind": "file",
+        "mode": 33261,
+        "payload_digest": "bbc4d79739e3e7cd8c30677b2aeaaf7603630ba2bf1c4795cfb0861a06ed12d1",
+        "entry_digest": "44c998dd2aaec9be217b3b887be3f4c6a7dc06887bb0cd0c8b33aa71287372e4",
+        "owners": [
+          "@exact:delivery"
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "commands": [
+    {
+      "command": "specsync check (no spec in scope)",
+      "success": true,
+      "exit_code": 0
+    }
+  ],
+  "requirement_ids": []
+}
