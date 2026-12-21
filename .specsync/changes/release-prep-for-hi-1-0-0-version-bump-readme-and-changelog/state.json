@@ -7,10 +7,11 @@
   "title": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
   "description": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
   "kind": "operations",
-  "state": "approved",
+  "state": "verifying",
+  "canonical_applied": true,
   "base_commit": "3879cfb4f93dba994d1fb19c3685a8d5e7e8519c",
   "created_at": 1797881691,
-  "updated_at": 1797881730,
+  "updated_at": 1797881741,
   "affected_specs": [],
   "affected_paths": [
     "Cargo.toml",

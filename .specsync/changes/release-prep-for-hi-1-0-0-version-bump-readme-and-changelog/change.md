@@ -1,6 +1,6 @@
 ---
 id: release-prep-for-hi-1-0-0-version-bump-readme-and-changelog
-state: approved
+state: verifying
 type: operations
 base_commit: 3879cfb4f93dba994d1fb19c3685a8d5e7e8519c
 ---
