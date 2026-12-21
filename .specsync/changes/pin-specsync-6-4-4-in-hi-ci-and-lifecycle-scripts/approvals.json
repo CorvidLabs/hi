@@ -1,0 +1,38 @@
+{
+  "approvals": [
+    {
+      "gate": "definition",
+      "actor": "0xLeif",
+      "timestamp": 1797881929,
+      "digest": "544ba56dcb6cf6db9bc49cd7f947fb8176083d224b4202a4967eea4db5e363a4",
+      "note": "relayed=pi chat; decided-by=0xLeif; words=are we fixing the ci on main for hi?; where=Antigravity CLI session 2026-12-21; recorded-by=antigravity-lead",
+      "approved_scope": {
+        "schema_version": 1,
+        "change_id": "pin-specsync-6-4-4-in-hi-ci-and-lifecycle-scripts",
+        "title": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
+        "description": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
+        "kind": "operations",
+        "affected_specs": [],
+        "affected_paths": [
+          ".github/workflows/ci.yml",
+          "scripts/check-specsync-lifecycle.sh",
+          "scripts/test-specsync-lifecycle.sh"
+        ],
+        "no_spec_change": true,
+        "no_spec_change_rationale": "Bump CI and lifecycle scripts from specsync 6.1.1 to 6.4.4 so workflow-v3 archives (fix-28+) pass check-specsync-lifecycle.sh.",
+        "acceptance_criteria": [
+          "test-specsync-lifecycle.sh and check-specsync-lifecycle.sh pass with specsync 6.4.4"
+        ],
+        "dependencies": [],
+        "supersedes": [],
+        "answers": {
+          "architecture_risk": "no",
+          "public_contract": "no"
+        }
+      },
+      "approved_delta_digests": {},
+      "approved_delta_bases": {}
+    }
+  ],
+  "reopenings": []
+}

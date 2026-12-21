@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "workflow_version": 2,
+  "workflow_origin_version": 2,
+  "id": "pin-specsync-6-4-4-in-hi-ci-and-lifecycle-scripts",
+  "slug": "pin-specsync-6-4-4-in-hi-ci-and-lifecycle-scripts",
+  "title": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
+  "description": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
+  "kind": "operations",
+  "state": "approved",
+  "base_commit": "00c59cee446b61ae3a96e8cd038a91e28f6214b3",
+  "created_at": 1797881892,
+  "updated_at": 1797881929,
+  "affected_specs": [],
+  "affected_paths": [
+    ".github/workflows/ci.yml",
+    "scripts/check-specsync-lifecycle.sh",
+    "scripts/test-specsync-lifecycle.sh"
+  ],
+  "no_spec_change": true,
+  "no_spec_change_rationale": "Bump CI and lifecycle scripts from specsync 6.1.1 to 6.4.4 so workflow-v3 archives (fix-28+) pass check-specsync-lifecycle.sh.",
+  "acceptance_criteria": [
+    "test-specsync-lifecycle.sh and check-specsync-lifecycle.sh pass with specsync 6.4.4"
+  ],
+  "selected_artifacts": [
+    "context",
+    "plan",
+    "testing"
+  ],
+  "dependencies": [],
+  "answers": {
+    "architecture_risk": "no",
+    "public_contract": "no"
+  }
+}
