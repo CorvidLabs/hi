@@ -1,0 +1,62 @@
+{
+  "timestamp": 1797881743,
+  "commit": "4766752dfd291e284bffcd1a95e2b0b47e538ed8",
+  "contract_digest": "0920305645ee648566e7ec0765f1d800f039cbf8e10af20fe1e0f89e28fcc53d",
+  "execution_digest": "3e7e9c8125d0d90af790425a2c0c5ffb140765dc32635f30f0b1a8a7bb64107f",
+  "workspace_digest": "59386e838ca9eee6be26eb756d9ba8670c20dda63212a75ea7ef181940479b4a",
+  "acceptance_input_digest": "b3abf1fc45eff05e446df60f7fb878c7cecab4009b78ccfea6ea2740b1d4f53a",
+  "acceptance_manifest": {
+    "schema_version": 1,
+    "entries": [
+      {
+        "path": "CHANGELOG.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "52ed7df6e7dc79a4dcf0ddc835cb2d7cd896f602e038d5cd9dea35c0ae3a29f5",
+        "entry_digest": "7b1b7a93d89294b86adce7a2f49b1aef32653f2e512bdd30438535954f3758b7",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "Cargo.lock",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "0d19e394dd59b94ad186e73c1f356ba7e88922681d830aecbd6aec6542fad247",
+        "entry_digest": "6c403027bae315d894b16c0da8523838a4280014a70b353e0f7309e17e9360ca",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "Cargo.toml",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "e646feee0643d9d648190a91210dc79db49cfe5b99ea3587e7c5932cbed8c3fc",
+        "entry_digest": "31c37afefe659769c12bc58ec8050b25adeefb98a076aaccbb4eb7fd2ec0a0fa",
+        "owners": [
+          "@exact:delivery"
+        ]
+      },
+      {
+        "path": "README.md",
+        "kind": "file",
+        "mode": 33188,
+        "payload_digest": "534d9353020f9746828deae6ebc8f89a0c649bbe38e3388812becaed61b9f80b",
+        "entry_digest": "e0d6e87b729adfb7a59a8501e5d28d86b6c9c0f14dfbf01a0203d16bedf61cf8",
+        "owners": [
+          "@exact:delivery"
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "commands": [
+    {
+      "command": "specsync check (no spec in scope)",
+      "success": true,
+      "exit_code": 0
+    }
+  ],
+  "requirement_ids": []
+}
