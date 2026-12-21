@@ -7,10 +7,11 @@
   "title": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
   "description": "Pin SpecSync 6.4.4 in hi CI and lifecycle scripts",
   "kind": "operations",
-  "state": "approved",
+  "state": "verifying",
+  "canonical_applied": true,
   "base_commit": "00c59cee446b61ae3a96e8cd038a91e28f6214b3",
   "created_at": 1797881892,
-  "updated_at": 1797881929,
+  "updated_at": 1797881936,
   "affected_specs": [],
   "affected_paths": [
     ".github/workflows/ci.yml",

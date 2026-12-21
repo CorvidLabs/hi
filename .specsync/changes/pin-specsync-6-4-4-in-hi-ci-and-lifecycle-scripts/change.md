@@ -1,6 +1,6 @@
 ---
 id: pin-specsync-6-4-4-in-hi-ci-and-lifecycle-scripts
-state: approved
+state: verifying
 type: operations
 base_commit: 00c59cee446b61ae3a96e8cd038a91e28f6214b3
 ---
