@@ -1,0 +1,39 @@
+{
+  "approvals": [
+    {
+      "gate": "definition",
+      "actor": "0xLeif",
+      "timestamp": 1797881730,
+      "digest": "0920305645ee648566e7ec0765f1d800f039cbf8e10af20fe1e0f89e28fcc53d",
+      "note": "relayed=pi chat; decided-by=0xLeif; words=ok and release hi 1.0.0 then; where=Antigravity CLI session 2026-12-21; recorded-by=antigravity-lead",
+      "approved_scope": {
+        "schema_version": 1,
+        "change_id": "release-prep-for-hi-1-0-0-version-bump-readme-and-changelog",
+        "title": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
+        "description": "Release prep for hi 1.0.0 version bump README and CHANGELOG",
+        "kind": "operations",
+        "affected_specs": [],
+        "affected_paths": [
+          "CHANGELOG.md",
+          "Cargo.lock",
+          "Cargo.toml",
+          "README.md"
+        ],
+        "no_spec_change": true,
+        "no_spec_change_rationale": "Bump human-intent to 1.0.0, update README Status to 1.0.0, and date the 1.0.0 CHANGELOG section; no behavior or contract changes.",
+        "acceptance_criteria": [
+          "Cargo.toml/Cargo.lock at 1.0.0, README and CHANGELOG updated for 1.0.0, fmt/clippy/test green"
+        ],
+        "dependencies": [],
+        "supersedes": [],
+        "answers": {
+          "architecture_risk": "no",
+          "public_contract": "no"
+        }
+      },
+      "approved_delta_digests": {},
+      "approved_delta_bases": {}
+    }
+  ],
+  "reopenings": []
+}
